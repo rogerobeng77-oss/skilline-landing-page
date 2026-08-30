@@ -8,10 +8,10 @@ body {
     font-family: 'Poppins', sans-serif;
 }
 
-.bg-yellow-500 {
+.bg-yellow-500 { background-color: #b55d00 !important;
     background-color: #F48C06;
 }
-.text-yellow-500 {
+.text-yellow-500 { color: #a16207; } .disabled-yellow-500 {
     color: #F48C06;
 }
 .floating { 
